@@ -1,0 +1,6 @@
+# dsh-prompt-editor bundle patch：把本包插入 profile 的插件树。
+# 安装：在 DSH 里用「插件 > 添加插件」选本目录，或由 install_bundle 安装。
+- insert:
+    - id: ui-prompt-editor
+      name: dsh-prompt-editor
+      config: {}

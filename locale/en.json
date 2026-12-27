@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "System prompt editor",
+    "description": "Edit, append to, or replace the Harness system prompt from Settings; changes apply from the next turn.",
+    "detail": "docs/DETAIL.md"
+  }
+}

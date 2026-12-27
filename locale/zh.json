@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "系统提示词编辑器",
+    "description": "在设置里直接编辑、追加或替换系统提示词，保存后下一轮对话即生效。",
+    "detail": "docs/DETAIL.md"
+  }
+}

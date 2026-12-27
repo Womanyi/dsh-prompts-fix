@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="System prompt editor">
+  <defs>
+    <linearGradient id="pe-g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7b8cff"/>
+      <stop offset="1" stop-color="#4a54c9"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="56" height="56" rx="14" fill="url(#pe-g)"/>
+  <rect x="13" y="17" width="25" height="4" rx="2" fill="#ffffff" opacity="0.95"/>
+  <rect x="13" y="27" width="35" height="4" rx="2" fill="#ffffff" opacity="0.8"/>
+  <rect x="13" y="37" width="16" height="4" rx="2" fill="#ffffff" opacity="0.6"/>
+  <g transform="translate(41 31) rotate(45)">
+    <rect x="0" y="0" width="7" height="16" rx="2" fill="#fff7da"/>
+    <path d="M0 16 L3.5 23 L7 16 Z" fill="#ffd166"/>
+    <rect x="0" y="0" width="7" height="4" rx="2" fill="#d8d0ff"/>
+  </g>
+</svg>

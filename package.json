@@ -1,0 +1,51 @@
+{
+  "name": "dsh-prompt-editor",
+  "version": "1.0.1",
+  "description": "系统提示词编辑器：在设置里直接编辑、追加或替换 DeepSeek Harness 的系统提示词，保存后下一轮对话即生效。",
+  "author": "ManYi（LuLu） <womanyi2023@outlook.com>",
+  "license": "MIT",
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "dsh",
+    "cordis",
+    "system-prompt",
+    "prompt-editor"
+  ],
+  "homepage": "https://github.com/Womanyi/dsh-prompts-fix#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Womanyi/dsh-prompts-fix.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Womanyi/dsh-prompts-fix/issues"
+  },
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": []
+    }
+  }
+}
